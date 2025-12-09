@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Episodes — Cartoon Multiverse Data Explorer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="episodes">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="site-title">Cartoon Multiverse Data Explorer</h1>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link" data-nav="home">Home</a></li>
+          <li><a href="characters.html" class="nav-link" data-nav="characters">Characters</a></li>
+          <li><a href="episodes.html" class="nav-link" data-nav="episodes">Episodes</a></li>
+          <li><a href="locations.html" class="nav-link" data-nav="locations">Locations</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section aria-labelledby="episodes-heading">
+      <h2 id="episodes-heading">Episode Explorer</h2>
+
+      <div class="controls">
+        <label for="season-select">Season</label>
+        <select id="season-select" aria-controls="episode-list">
+          <option value="">— Select Season —</option>
+        </select>
+      </div>
+
+      <div id="episodes-status" class="status" role="status" aria-live="polite"></div>
+
+      <section id="episode-list" class="grid" aria-live="polite" aria-label="Episodes list"></section>
+
+      <!-- Modal-like area for episode characters (simple accessible details area) -->
+      <section id="episode-characters" aria-labelledby="episode-characters-heading">
+        <h3 id="episode-characters-heading" class="visually-hidden">Characters in the selected episode</h3>
+        <div id="episode-details"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>Uses the Rick &amp; Morty API — episodes endpoint.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

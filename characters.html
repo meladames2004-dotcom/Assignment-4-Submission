@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Characters — Cartoon Multiverse Data Explorer</title>
+</head>
+<body data-page="characters">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="site-title">Cartoon Multiverse Data Explorer</h1>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link" data-nav="home">Home</a></li>
+          <li><a href="characters.html" class="nav-link" data-nav="characters">Characters</a></li>
+          <li><a href="episodes.html" class="nav-link" data-nav="episodes">Episodes</a></li>
+          <li><a href="locations.html" class="nav-link" data-nav="locations">Locations</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section aria-labelledby="char-search">
+      <h2 id="char-search">Character Explorer</h2>
+
+      <form id="search-form" class="controls" aria-label="Character search form">
+        <label for="search-name">Name</label>
+        <input id="search-name" type="text" name="name" placeholder="e.g. Rick, Beth" />
+
+        <label for="status-filter">Status</label>
+        <select id="status-filter" name="status">
+          <option value="">Any</option>
+          <option value="alive">Alive</option>
+          <option value="dead">Dead</option>
+          <option value="unknown">Unknown</option>
+        </select>
+
+        <button id="search-btn" type="submit">Search</button>
+      </form>
+
+      <div id="char-status" class="status" role="status" aria-live="polite"></div>
+
+      <section id="results" class="grid" aria-live="polite" aria-label="Search results"></section>
+
+      <div id="pagination" class="pagination" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>Uses the Rick &amp; Morty API — characters endpoint.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
